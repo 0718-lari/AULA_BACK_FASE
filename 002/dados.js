@@ -1,0 +1,17 @@
+// criar uma coleção
+let nomes = ['João', 'Ana','Carlos'];
+let frutas = ['larnaja', 'banana', 'abacaxi'];
+
+function soma(a, b){
+    return a + b;
+}
+
+// criar a exportação
+// module.exports  = nomes;
+// module.exports  = frutas;
+
+module.exports = {
+    nomes,
+    frutas,
+    soma
+}
